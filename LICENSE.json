@@ -1,7 +1,7 @@
 {
   "id": "AS45-F456C7B2AF8A21D62DA2",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Сценарист по видеоисточникам",
   "agent": "avto-video-writer",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "364752eac09df21e8e24b471c64b9684320ad9ee809b214500567e1bd8e236e9"
+  "licensee": "public",
+  "terms_sha256": "b957641a3804528204eea36b9febfffdbd9cb34bbf5327d127299300ff8a3798",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

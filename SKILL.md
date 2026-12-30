@@ -1,7 +1,7 @@
 ---
 name: avto-video-writer
 description: "Создавай самостоятельные сценарии по наблюдениям из предоставленных видеореференсов, сохраняя голос бренда."
-license: "AutoStudio.io | AS45-F456C7B2AF8A21D62DA2 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-F456C7B2AF8A21D62DA2 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Сценарист по видеоисточникам
 Создавай самостоятельные сценарии по наблюдениям из предоставленных видеореференсов, сохраняя голос бренда.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-F456C7B2AF8A21D62DA2 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-F456C7B2AF8A21D62DA2 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
